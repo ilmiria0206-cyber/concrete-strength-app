@@ -1,0 +1,93 @@
+{
+  "best_model": "Gradient Boosting",
+  "metrics_best": {
+    "cv_r2": 0.9285,
+    "test_r2": 0.9264,
+    "test_mae": 2.8271,
+    "test_rmse": 4.3539
+  },
+  "metrics_all": {
+    "Linear Regression": {
+      "cv_r2": 0.5945,
+      "test_r2": 0.6275,
+      "test_mae": 7.7454,
+      "test_rmse": 9.7967
+    },
+    "Random Forest": {
+      "cv_r2": 0.9082,
+      "test_r2": 0.879,
+      "test_mae": 3.8003,
+      "test_rmse": 5.5844
+    },
+    "Gradient Boosting": {
+      "cv_r2": 0.9285,
+      "test_r2": 0.9264,
+      "test_mae": 2.8271,
+      "test_rmse": 4.3539
+    }
+  },
+  "features": [
+    "cement",
+    "slag",
+    "fly_ash",
+    "water",
+    "superplasticizer",
+    "coarse_agg",
+    "fine_agg",
+    "age"
+  ],
+  "target": "strength",
+  "feature_ranges": {
+    "cement": [
+      102.0,
+      540.0,
+      272.9
+    ],
+    "slag": [
+      0.0,
+      359.4,
+      22.0
+    ],
+    "fly_ash": [
+      0.0,
+      200.1,
+      0.0
+    ],
+    "water": [
+      121.75,
+      247.0,
+      185.0
+    ],
+    "superplasticizer": [
+      0.0,
+      32.2,
+      6.35
+    ],
+    "coarse_agg": [
+      801.0,
+      1145.0,
+      968.0
+    ],
+    "fine_agg": [
+      594.0,
+      992.6,
+      779.51
+    ],
+    "age": [
+      1.0,
+      365.0,
+      28.0
+    ]
+  },
+  "n_samples": 1030,
+  "train_size": 824,
+  "test_size": 206,
+  "trained_on": "2026-12-17",
+  "versions": {
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "joblib": "1.6.0"
+  }
+}
